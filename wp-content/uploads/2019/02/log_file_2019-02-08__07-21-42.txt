@@ -1,0 +1,75 @@
+
+---Downloaded files---
+The import files for: Main Demo were successfully downloaded!
+MAX EXECUTION TIME = 200
+Files info:
+Site URL = http://localhost/wordpress
+Data file = D:\xampp\htdocs\wordpress/wp-content/uploads/2019/02/demo-content-import-file_2019-02-08__07-21-42.xml
+Widget file = not defined!
+Customizer file = not defined!
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 1
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 2
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 3
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 4
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 5
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 6
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+------
+Completed AJAX call number: 7
+
+
+---Debugging---
+Begin to import the media files from the XML
+
+---Importing content---
+
+MAX EXECUTION TIME = 300
+MEMORY LIMIT = 350M
+
+---Debugging---
+After importing the media files from the XML
+
+---pt-ocdi/before_widgets_import---
+
+
+---Completed---
+The Demo has been imported in 206.15779089928econds.

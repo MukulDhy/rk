@@ -1,0 +1,4 @@
+[24-Sep-2023 22:24:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello-dolly/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello-dolly/hello.php on line 69

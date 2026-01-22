@@ -1,0 +1,20 @@
+[04-Dec-2021 08:12:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home2/rakheqc7/public_html/wp-includes/theme-compat/sidebar.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/theme-compat/sidebar.php on line 9
+[04-Dec-2021 08:20:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function post_class() in /home2/rakheqc7/public_html/wp-includes/theme-compat/embed-content.php:13
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/theme-compat/embed-content.php on line 13
+[04-Dec-2021 13:16:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php on line 9
+[04-Dec-2021 13:16:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php on line 9
+[04-Dec-2021 14:19:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function _deprecated_file() in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php:9
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/theme-compat/header.php on line 9

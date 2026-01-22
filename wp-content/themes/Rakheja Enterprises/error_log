@@ -1,0 +1,32 @@
+[22-May-2021 08:11:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php:1
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php on line 1
+[22-Nov-2021 10:33:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/index.php on line 2
+[22-Nov-2021 10:33:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php:1
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php on line 1
+[22-Nov-2021 10:33:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function language_attributes() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/header.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/header.php on line 2
+[26-Nov-2021 01:16:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php:1
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php on line 1
+[29-Nov-2021 00:39:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php:1
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/404.php on line 1
+[29-Nov-2021 00:39:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/index.php on line 2
+[29-Nov-2021 00:39:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function language_attributes() in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/header.php:2
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-content/themes/Rakheja Enterprises/header.php on line 2

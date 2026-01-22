@@ -1,0 +1,28 @@
+[04-Dec-2021 06:56:32 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-meta.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-meta.php on line 19
+[04-Dec-2021 06:56:34 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-meta.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-meta.php on line 19
+[04-Dec-2021 09:12:41 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-archives.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-archives.php on line 17
+[04-Dec-2021 11:23:46 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-nav-menu-widget.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-nav-menu-widget.php on line 17
+[04-Dec-2021 12:23:38 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-text.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-text.php on line 17
+[04-Dec-2021 12:59:35 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Widget' not found in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-links.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/widgets/class-wp-widget-links.php on line 17
+[29-Nov-2022 04:08:02 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Widget" not found in /home/tnmfil2dur92/public_html/wp-includes/widgets/class-wp-widget-tag-cloud.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/widgets/class-wp-widget-tag-cloud.php on line 17

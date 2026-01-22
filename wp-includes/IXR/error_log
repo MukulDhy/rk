@@ -1,0 +1,4 @@
+[24-Oct-2021 01:40:06 UTC] PHP Fatal error:  Uncaught Error: Class 'IXR_Client' not found in /home2/rakheqc7/public_html/wp-includes/IXR/class-IXR-clientmulticall.php:8
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/IXR/class-IXR-clientmulticall.php on line 8

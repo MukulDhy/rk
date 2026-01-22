@@ -1,0 +1,20 @@
+[04-Dec-2021 03:04:17 UTC] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/SipHash.php:12
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/SipHash.php on line 12
+[04-Dec-2021 05:18:49 UTC] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Curve25519' not found in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Ed25519.php:10
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Ed25519.php on line 10
+[04-Dec-2021 09:43:11 UTC] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Util' not found in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Salsa20.php on line 10
+[04-Dec-2021 12:36:22 UTC] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_ChaCha20' not found in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php:10
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/HChaCha20.php on line 10
+[04-Dec-2021 13:33:12 UTC] PHP Fatal error:  Uncaught Error: Class 'ParagonIE_Sodium_Core_Curve25519_H' not found in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/sodium_compat/src/Core/Curve25519.php on line 16

@@ -1,0 +1,84 @@
+[03-Dec-2021 16:18:43 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Panel' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menus-panel.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menus-panel.php on line 19
+[03-Dec-2021 20:50:21 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-media-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-media-control.php on line 17
+[03-Dec-2021 21:48:50 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-locations-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-locations-control.php on line 17
+[03-Dec-2021 22:22:08 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Setting' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-custom-css-setting.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-custom-css-setting.php on line 19
+[03-Dec-2021 22:22:12 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Setting' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-custom-css-setting.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-custom-css-setting.php on line 19
+[04-Dec-2021 03:54:28 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-new-menu-control.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-new-menu-control.php on line 19
+[04-Dec-2021 04:03:26 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Cropped_Image_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-site-icon-control.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-site-icon-control.php on line 19
+[04-Dec-2021 04:38:55 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-item-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-item-control.php on line 17
+[04-Dec-2021 04:38:59 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-item-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-item-control.php on line 17
+[04-Dec-2021 07:19:07 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-theme-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-theme-control.php on line 17
+[04-Dec-2021 07:23:01 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Media_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-upload-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-upload-control.php on line 17
+[04-Dec-2021 07:32:44 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-widget-area-customize-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-widget-area-customize-control.php on line 17
+[04-Dec-2021 08:13:28 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-location-control.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-location-control.php on line 19
+[04-Dec-2021 08:14:55 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Setting' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-background-image-setting.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-background-image-setting.php on line 17
+[04-Dec-2021 09:28:16 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Upload_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-image-control.php on line 17
+[04-Dec-2021 09:53:55 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Panel' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menus-panel.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menus-panel.php on line 19
+[04-Dec-2021 10:32:23 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Setting' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-setting.php:21
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-setting.php on line 21
+[04-Dec-2021 10:41:33 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Image_Control' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-background-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-background-image-control.php on line 17
+[04-Dec-2021 11:17:38 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Section' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-section.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-nav-menu-section.php on line 19
+[04-Dec-2021 13:31:51 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Setting' not found in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-header-image-setting.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/customize/class-wp-customize-header-image-setting.php on line 19
+[01-Jan-2024 07:24:17 UTC] PHP Fatal error:  Uncaught Error: Class "WP_Customize_Image_Control" not found in /home/tnmfil2dur92/public_html/wp-includes/customize/class-wp-customize-background-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/customize/class-wp-customize-background-image-control.php on line 17

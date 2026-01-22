@@ -1,0 +1,24 @@
+[17-Mar-2022 17:39:12 UTC] PHP Fatal error:  Array and string offset access syntax with curly braces is no longer supported in /home/tnmfil2dur92/public_html/wp-includes/script-loader.php on line 757
+[17-Mar-2022 17:40:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/formatting.php:4803
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/functions.php(957): wp_parse_str()
+#1 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/inc/class-wpseo-shortlinker.php(37): add_query_arg()
+#2 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/inc/class-wpseo-shortlinker.php(50): WPSEO_Shortlinker->build_shortlink()
+#3 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-product-upsell-notice.php(139): WPSEO_Shortlinker::get()
+#4 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-product-upsell-notice.php(107): WPSEO_Product_Upsell_Notice->get_notification()
+#5 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-product-upsell-notice.php(39): WPSEO_Product_Upsell_Notice->remove_notification()
+#6 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-admin.php(335): WPSEO_Product_Upsell_Notice->initialize()
+#7 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-admin.php(85): WPSEO_Admin->set_upsell_notice()
+#8 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/admin/class-admin-init.php(31): WPSEO_Admin->__construct()
+#9 /home/tnmfil2dur92/public_html/wp-content/plugins/wordpress-seo/wp-seo-main.php(419): WPSEO_Admin_Init->__construct()
+#10 /home/tnmfil2dur92/public_html/wp-includes/class-wp-hook.php(286): wpseo_admin_init()
+#11 /home/tnmfil2dur92/public_html/wp-includes/class-wp-hook.php(310): WP_Hook->apply_filters()
+#12 /home/tnmfil2dur92/public_html/wp-includes/plugin.php(465): WP_Hook->do_action()
+#13 /home/tnmfil2dur92/public_html/wp-settings.php(394): do_action()
+#14 /home/tnmfil2dur92/public_html/wp-config.php(89): require_once('/home/tnmfil2du...')
+#15 /home/tnmfil2dur92/public_html/wp-load.php(50): require_once('/home/tnmfil2du...')
+#16 /home/tnmfil2dur92/public_html/wp-admin/admin.php(34): require_once('/home/tnmfil2du...')
+#17 /home/tnmfil2dur92/public_html/wp-admin/network/admin.php(13): require_once('/home/tnmfil2du...')
+#18 /home/tnmfil2dur92/public_html/wp-admin/network/upgrade.php(11): require_once('/home/tnmfil2du...')
+#19 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/formatting.php on line 4803

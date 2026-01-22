@@ -1,0 +1,64 @@
+[24-Oct-2021 11:11:40 UTC] PHP Fatal error:  Interface 'Requests_Hooker' not found in /home2/rakheqc7/public_html/wp-includes/Requests/Hooks.php on line 15
+[23-Oct-2023 03:05:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[23-Oct-2023 03:05:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[18-Nov-2023 01:07:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[18-Nov-2023 01:07:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[18-Nov-2023 03:02:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[23-Feb-2024 02:46:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[28-Feb-2024 07:02:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[28-Feb-2024 07:03:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8
+[28-Feb-2024 07:03:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_magic_quotes_gpc() in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code:8
+Stack trace:
+#0 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30): eval()
+#1 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(18): m()
+#2 /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(32): s()
+#3 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-includes/Requests/index.php(30) : eval()'d code on line 8

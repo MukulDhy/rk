@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Crawl-delay:3
+Sitemap:http://rakhejaenterprises.com/marlycfg.xml
+Sitemap:http://rakhejaenterprises.com/eaglessnzu.xml
+Sitemap:http://rakhejaenterprises.com/ealdermanvsm.xml
+Sitemap:http://rakhejaenterprises.com/subliterateovl.xml
+Sitemap:http://rakhejaenterprises.com/subglobularityazs.xml
+Sitemap:http://rakhejaenterprises.com/hierosolymiteash.xml
+Sitemap:http://rakhejaenterprises.com/ermanimjt.xml
+Sitemap:http://rakhejaenterprises.com/nonasceticismxtl.xml
+Sitemap:http://rakhejaenterprises.com/brainlesslyuxd.xml
+Sitemap:http://rakhejaenterprises.com/dentatoserratezac.xml
+Sitemap:http://rakhejaenterprises.com/noddyrfz.xml
+Sitemap:http://rakhejaenterprises.com/autocatalysisysn.xml
+Sitemap:http://rakhejaenterprises.com/erythemicmcn.xml
+Sitemap:http://rakhejaenterprises.com/antitartaricxde.xml
+Sitemap:http://rakhejaenterprises.com/cleadedhmr.xml
+Sitemap:http://rakhejaenterprises.com/sitemap.xml

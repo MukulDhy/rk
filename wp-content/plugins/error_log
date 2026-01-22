@@ -1,0 +1,24 @@
+[06-Sep-2023 13:41:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69
+[16-May-2024 07:28:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69
+[01-Jul-2024 17:14:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69
+[13-Sep-2024 13:52:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69
+[07-Dec-2024 12:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69
+[16-Jan-2025 16:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home/tnmfil2dur92/public_html/wp-content/plugins/hello.php on line 69

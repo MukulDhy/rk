@@ -1,0 +1,2 @@
+[23-Oct-2021 17:29:26 UTC] PHP Fatal error:  Interface 'Requests_Transport' not found in /home2/rakheqc7/public_html/wp-includes/Requests/Transport/fsockopen.php on line 15
+[24-Oct-2021 00:27:26 UTC] PHP Fatal error:  Interface 'Requests_Transport' not found in /home2/rakheqc7/public_html/wp-includes/Requests/Transport/cURL.php on line 15

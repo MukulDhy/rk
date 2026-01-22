@@ -1,0 +1,8 @@
+[04-Dec-2021 09:53:20 UTC] PHP Fatal error:  Uncaught Error: Class 'Requests_Exception' not found in /home2/rakheqc7/public_html/wp-includes/Requests/Exception/HTTP.php:13
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/Requests/Exception/HTTP.php on line 13
+[04-Dec-2021 10:13:44 UTC] PHP Fatal error:  Uncaught Error: Class 'Requests_Exception' not found in /home2/rakheqc7/public_html/wp-includes/Requests/Exception/HTTP.php:13
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/Requests/Exception/HTTP.php on line 13

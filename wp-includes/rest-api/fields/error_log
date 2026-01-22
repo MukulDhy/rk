@@ -1,0 +1,4 @@
+[04-Dec-2021 05:14:18 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_REST_Meta_Fields' not found in /home2/rakheqc7/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/rest-api/fields/class-wp-rest-user-meta-fields.php on line 17

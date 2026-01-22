@@ -1,0 +1,450 @@
+<style>
+    /* ================= STATS BANNER ================= */
+    .stats-wrapper {
+        padding: 40px 15px;
+        background: #f9f9f9;
+    }
+
+    .stats-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .stat-box {
+        flex: 1;
+        min-width: 260px;
+        max-width: 350px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .stat-box p {
+        font-size: 18px;
+        margin: 8px 0;
+        font-family: inherit;
+        color: #333;
+    }
+
+    .stat-box h2 {
+        font-size: 44px;
+        margin: 10px 0;
+        font-weight: 700;
+    }
+
+    /* ================= COMMON SECTION ================= */
+    .custom-section {
+        padding: 50px 15px;
+    }
+
+    .custom-title {
+        text-align: center;
+        font-size: 34px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .custom-desc {
+        max-width: 900px;
+        margin: 0 auto 40px auto;
+        text-align: center;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #444;
+    }
+
+    /* ================= ICON GRID ================= */
+    .icon-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .icon-box {
+        width: 180px;
+        text-align: center;
+    }
+
+    .icon-box img {
+        max-width: 100px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .icon-box h3 {
+        font-size: 18px;
+        margin-top: 12px;
+        font-weight: 500;
+    }
+
+    /* ================= COMPLIANCE ================= */
+    .compliance-box {
+        width: 180px;
+        text-align: center;
+    }
+
+    .compliance-box img {
+        max-width: 80px;
+        margin: 6px;
+        display: inline-block;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 991px) {
+        .stat-box h2 {
+            font-size: 38px;
+        }
+
+        .custom-title {
+            font-size: 30px;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .stats-wrapper {
+            padding: 25px 10px;
+        }
+
+        .stat-box h2 {
+            font-size: 32px;
+        }
+
+        .stat-box p {
+            font-size: 16px;
+        }
+
+        .icon-box,
+        .compliance-box {
+            width: 100%;
+            max-width: 260px;
+        }
+    }
+</style>
+
+
+<section id="slider" class="slider-parallax swiper_wrapper full-screen clearfix">
+    <div class="swiper-container swiper-parent">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/21.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/222.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/1.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/kids-3.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/kids3.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/babies-1.jpg');" ?>
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/12122.jpg');" ?>
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/ladies-1.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/223.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/ladies-2.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+            <div class="swiper-slide dark"
+                style="background-image: url('<?php echo bloginfo('template_url'); ?>/images/224.jpg');">
+                <div class="container clearfix"></div>
+            </div>
+        </div>
+        <div id="slider-arrow-left"></div>
+        <div id="slider-arrow-right"></div>
+    </div>
+</section>
+<!-- Content ============================================= -->
+<section id="content">
+    <div class="content-wrap">
+        <!-- <div class="container clear-bottommargin clearfix">
+            <div class="row">
+                <div class="section notopmargin notopborder">
+                    <div class="container clearfix">
+                        <div class="heading-block center nomargin">
+                            <h3>Welcome to Rakheja Enterprises LLP</h3>
+                            <h4>Government Recognised Garment Export House</h4>
+                            <h5>Consumer Satisfaction</h5>
+                            <h6></h6>
+                        </div>
+                    </div>
+                </div>
+                <a href="gallery/">
+
+                </a>
+            </div>
+        </div> -->
+        <div class="section nobottommargin">
+            <div class="container clear-bottommargin clearfix">
+                <div class="row topmargin-sm clearfix">
+                    <div class="container clearfix">
+
+                        <div class="col_two_third col_last mb-0">
+
+                            <div class="heading-block" style="margin-bottom:5px;">
+                                <h3 style="color:#17a98c; margin-bottom:5px;">
+                                    Rakheja Enterprises LLP
+                                </h3>
+                            </div>
+
+                            <div style="text-align:justify; line-height:1.6; padding-bottom:10px;">
+                                Rakheja Enterprises LLP is a Star Government–recognized Export House, based in Gurgaon,
+                                India, and established in 1987. We are a leading manufacturer and exporter of woven &
+                                knitted garments for babies, children, and women, supplying to reputed brands across
+                                Europe, the UK, the USA and South Korea.
+                            </div>
+
+                            <div style="text-align:justify; line-height:1.6; padding-bottom:10px;">
+                                We operate three air-cooled, dust-free manufacturing facilities in Gurgaon and Manesar,
+                                with a combined production capacity of 2.5 million garments per annum. All units are
+                                fully compliant, regularly audited and certified including SA 8000, SEDEX, GOTS,
+                                OEKO-TEX® and CAT 6 (Next). We follow ethical practices, human rights protection,
+                                women’s empowerment and environmental responsibility.
+                            </div>
+
+                            <div style="text-align:justify; line-height:1.6; padding-bottom:10px;">
+                                We strongly believe in long-term partnerships based on trust, transparency and
+                                performance. Our professional team ensures efficient manufacturing, cost control,
+                                on-time delivery and consistent quality.
+                            </div>
+
+                            <div style="text-align:justify; line-height:1.6;">
+                                Your team is welcome to visit our factory and showroom at any time. We would also be
+                                pleased to visit your office at your convenience. We look forward to your positive
+                                response and assure you of our best services at all times.
+                            </div>
+
+                        </div>
+
+                        <div class="col_one_third center">
+                            <img src="wp-content/2019/06/RAK-331.jpg" alt="Rakheja Enterprises" <img
+                                src="wp-content/uploads/" alt="Rakheja Enterprises" style="max-width:100%; height:auto;"
+                                data-animate="fadeInLeft">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= STATS ================= -->
+        <div style="padding:40px 15px;background:#f9f9f9;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:30px;max-width:1200px;margin:auto;">
+
+                <div style="flex:1;min-width:260px;max-width:350px;text-align:center;padding:20px;">
+                    <p style="font-size:18px;margin:8px 0;color:#333;">Capacity of producing</p>
+                    <h2 style="font-size:44px;margin:10px 0;font-weight:700;">10 Million</h2>
+                    <p style="font-size:18px;margin:8px 0;color:#333;">garments per year</p>
+                </div>
+
+                <div style="flex:1;min-width:260px;max-width:350px;text-align:center;padding:20px;">
+                    <p style="font-size:18px;margin:8px 0;color:#333;">Investing in our employees</p>
+                    <h2 style="font-size:44px;margin:10px 0;font-weight:700;">4000+</h2>
+                    <p style="font-size:18px;margin:8px 0;color:#333;">employees trained under P.A.C.E.</p>
+                </div>
+
+                <div style="flex:1;min-width:260px;max-width:350px;text-align:center;padding:20px;">
+                    <p style="font-size:18px;margin:8px 0;color:#333;">Working towards being</p>
+                    <h2 style="font-size:44px;margin:10px 0;font-weight:700;">100%</h2>
+                    <p style="font-size:18px;margin:8px 0;color:#333;">sustainable</p>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= GOOD BUSINESS ================= -->
+        <div style="padding:50px 15px;">
+            <h2 style="text-align:center;font-size:34px;font-weight:700;margin-bottom:15px;">Good Business</h2>
+
+            <p
+                style="max-width:900px;margin:0 auto 40px auto;text-align:center;font-size:15px;line-height:1.7;color:#444;">
+                The five pillars of our Good Business approach allows us to align our growth with the development of
+                people, the community and the environment.
+            </p>
+
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:30px;">
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_1.png"
+                        style="max-width:100px;display:block;margin:auto;">
+                    <h3 style="font-size:18px;margin-top:12px;">Environmental Sustainability</h3>
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_2.png"
+                        style="max-width:100px;display:block;margin:auto;">
+                    <h3 style="font-size:18px;margin-top:12px;">Women’s Advancement</h3>
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_3.png"
+                        style="max-width:100px;display:block;margin:auto;">
+                    <h3 style="font-size:18px;margin-top:12px;">Skilling & Training</h3>
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_4.png"
+                        style="max-width:100px;display:block;margin:auto;">
+                    <h3 style="font-size:18px;margin-top:12px;">Health & Wellbeing</h3>
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_5.png"
+                        style="max-width:100px;display:block;margin:auto;">
+                    <h3 style="font-size:18px;margin-top:12px;">Protecting Human Rights</h3>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= COMPLIANCE ================= -->
+        <div style="padding:50px 15px;">
+            <h2 style="text-align:center;font-size:34px;font-weight:700;margin-bottom:30px;">Compliance Approved</h2>
+
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:30px;">
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_1.png"
+                        style="max-width:80px;margin:6px;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_2.png"
+                        style="max-width:80px;margin:6px;">
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_3.png"
+                        style="max-width:80px;margin:6px;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_4.png"
+                        style="max-width:80px;margin:6px;">
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_5.png"
+                        style="max-width:80px;margin:6px;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_6.png"
+                        style="max-width:80px;margin:6px;">
+                </div>
+
+                <div style="width:180px;text-align:center;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_7.png"
+                        style="max-width:80px;margin:6px;">
+                    <img src="wp-content/themes/Rakheja Enterprises/images/NewImages/HOME_CP_8.png"
+                        style="max-width:80px;margin:6px;">
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <div style="width:100%;color:black;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif;">
+
+            <div
+                style="max-width:1200px;margin:0 auto;padding:30px 15px;display:flex;flex-wrap:wrap;gap:30px;box-sizing:border-box;align-items:flex-start;">
+
+                <!-- LEFT : CONTACT -->
+                <div style="flex:1 1 320px;min-width:260px;">
+
+                    <div style="font-size:18px;font-weight:600;margin:0 0 12px 0;">
+                        Get in Touch
+                    </div>
+
+                    <div style="line-height:1.7;font-size:14px;">
+
+                        <div style="margin-bottom:10px;">
+                            Plot No. 74,<br>
+                            Udyog Vihar, Phase-4<br>
+                            Gurugram, Haryana -122016
+                        </div>
+
+                        <div style="margin-bottom:6px;">
+                            Phone:
+                            <a href="tel:+911244015670" style="color:#17a98c;text-decoration:none;">
+                                +91-124-4015670
+                            </a>
+                        </div>
+
+                        <div>
+                            Email:
+                            <a href="mailto:info@rakhejaenterpries.com" style="color:#17a98c;text-decoration:none;">
+                                info@rakhejaenterpries.com
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT : MAP -->
+                <div style="flex:1 1 500px;min-width:280px;">
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.495599876168!2d77.08089570990936!3d28.494733275639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d193feaaaaaab%3A0xded4dd2691f2c113!2sRakheja%20Enterprises%20LLP!5e0!3m2!1sen!2sin!4v1768963291153!5m2!1sen!2sin"
+                        style="width:100%;height:240px;border:0;display:block;border-radius:6px;" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- <div class="clear"></div>
+<a class="button button-full button-dark center tright bottommargin-lg" href="gallery/">
+<span class="container clearfix">More than 100+ predefined Portfolio Grid Layouts. <strong>See More</strong> <i class="icon-caret-right"></i></span></a>
+<div class="container clearfix">
+<div class="clear"></div> -->
+        <!--
+<div class="heading-block center">
+<h4>Our Clients</h4>
+</div>
+<ul class="clients-grid grid-6 nobottommargin clearfix">
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/1.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/2.png" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/3.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/4.png" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/5.png" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/6.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/7.gif" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/8.png" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/9.png" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/10.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/11.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/12.jpg" alt="Clients" /></a></li>
+ 	<li><a href="clients/"><img src="<?php echo bloginfo('template_url'); ?>/clients/13.png" alt="Clients" /></a></li>
+</ul>
+-->
+    </div>
+    </div>
+</section><!-- #content end -->
+
+<!-- #wrapper end -->

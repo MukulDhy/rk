@@ -1,0 +1,36 @@
+[23-Oct-2021 18:15:45 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_handler' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.matroska.php:216
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.matroska.php on line 216
+[23-Oct-2021 20:13:52 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_handler' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.flv.php:76
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.flv.php on line 76
+[23-Oct-2021 20:22:39 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.tag.id3v2.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.tag.id3v2.php on line 17
+[23-Oct-2021 20:41:50 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.riff.php:26
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.riff.php on line 26
+[24-Oct-2021 00:02:33 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.asf.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.asf.php on line 17
+[24-Oct-2021 01:03:34 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.quicktime.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio-video.quicktime.php on line 18
+[24-Oct-2021 04:30:52 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio.ogg.php:17
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio.ogg.php on line 17
+[04-Dec-2021 06:07:35 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_lib' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio.flac.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.audio.flac.php on line 18
+[04-Dec-2021 08:14:55 UTC] PHP Fatal error:  Uncaught Error: Class 'getid3_handler' not found in /home2/rakheqc7/public_html/wp-includes/ID3/module.tag.lyrics3.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/rakheqc7/public_html/wp-includes/ID3/module.tag.lyrics3.php on line 18
